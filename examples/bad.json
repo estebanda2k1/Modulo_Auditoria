@@ -1,0 +1,33 @@
+{
+  "system": "demo-sms-deficiente",
+  "otp": {
+    "csprng": false, "generator": "Math.random", "digits": 4, "ttl_seconds": 900,
+    "single_use": false, "atomic_consume": false, "storage": "plaintext"
+  },
+  "rate_limits": {
+    "verify_attempts": null, "persistent": false, "reset_on_new_code": true,
+    "on_max_attempts": "none"
+  },
+  "sms": {
+    "channel": "email",
+    "preregistered_phone": false,
+    "gateway_tls": false,
+    "unrestricted_alternative": false,
+    "subscriber_risk_notice": false,
+    "migration_plan": false,
+    "phone_change_requires_rebinding": false,
+    "sim_swap_check": false,
+    "invalidate_previous_on_resend": false,
+    "max_sends_per_window": 0,
+    "resend_cooldown_seconds": 0
+  },
+  "predictor": { "attacks": [
+    { "type": "prediction", "success": true, "details": "Siguiente código predicho con 92% de acierto" },
+    { "type": "reuse", "success": true },
+    { "type": "concurrency", "success": true },
+    { "type": "bruteforce", "success": true, "attempts_before_block": 10000 },
+    { "type": "code_regeneration", "success": true },
+    { "type": "sms_flooding", "success": true }
+  ]},
+  "stats": { "nist_800_22": { "passed": false } }
+}

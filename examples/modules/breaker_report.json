@@ -1,0 +1,13 @@
+{
+  "attacks": [
+    {
+      "type": "markov_topk",
+      "scenario": "dataset_otp.csv",
+      "samples_evaluated": 199,
+      "search_space": 1000000,
+      "top_k": 256,
+      "hits_top_k": 0,
+      "hits_top_1": 0
+    }
+  ]
+}

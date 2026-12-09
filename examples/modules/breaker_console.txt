@@ -1,0 +1,34 @@
+
+>>> EVALUANDO ESCENARIO DEFECTUOSO (COREA TTA) <<<
+[*] Entrenando modelo de Markov con 800 muestras...
+[+] Total de estados únicos detectados: 795
+
+==================================================
+REPORTE DE RUPTURA: dataset_otps_ejemplo.csv
+==================================================
+  - Muestras de prueba:             199
+  - Espacio de búsqueda reducido:   de 1.000.000 a 256 candidatos
+  - Reducción del espacio de claves: 99.9744%
+  - Accuracy Top-1 (primer intento): 0.00%
+  - Accuracy Top-256 (en ventana):  0.00% (Azar normal: 0.0256%)
+  - Tiempo medio de inferencia:      0.407 ms
+  - Tiempo total de entrenamiento:   0.55 ms
+==================================================
+
+
+>>> EVALUANDO LÍNEA BASE SEGURA (GOOGLE RFC 6238) <<<
+[*] Entrenando modelo de Markov con 800 muestras...
+[+] Total de estados únicos detectados: 799
+
+==================================================
+REPORTE DE RUPTURA: dataset_rfc_control.csv
+==================================================
+  - Muestras de prueba:             199
+  - Espacio de búsqueda reducido:   de 1.000.000 a 256 candidatos
+  - Reducción del espacio de claves: 99.9744%
+  - Accuracy Top-1 (primer intento): 0.00%
+  - Accuracy Top-256 (en ventana):  0.00% (Azar normal: 0.0256%)
+  - Tiempo medio de inferencia:      0.384 ms
+  - Tiempo total de entrenamiento:   0.51 ms
+==================================================
+

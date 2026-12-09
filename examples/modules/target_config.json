@@ -1,0 +1,29 @@
+{
+  "_comment": "Valores ILUSTRATIVOS: ni el generador ni el rompedor entregan estos datos; deben salir del sistema SMS auditado y sus pruebas en vivo.",
+  "system": "demo-integracion-sms",
+  "otp": { "ttl_seconds": 300, "single_use": true, "atomic_consume": true, "storage": "hmac" },
+  "rate_limits": {
+    "verify_attempts": 5, "persistent": true, "reset_on_new_code": false,
+    "on_max_attempts": "disable_authenticator"
+  },
+  "sms": {
+    "channel": "sms",
+    "preregistered_phone": true,
+    "gateway_tls": true,
+    "unrestricted_alternative": true,
+    "subscriber_risk_notice": true,
+    "migration_plan": true,
+    "phone_change_requires_rebinding": true,
+    "sim_swap_check": true,
+    "invalidate_previous_on_resend": true,
+    "max_sends_per_window": 5,
+    "resend_cooldown_seconds": 60
+  },
+  "predictor": { "attacks": [
+    { "type": "reuse", "success": false },
+    { "type": "concurrency", "success": false },
+    { "type": "bruteforce", "success": false, "attempts_before_block": 5 },
+    { "type": "code_regeneration", "success": false },
+    { "type": "sms_flooding", "success": false }
+  ]}
+}
